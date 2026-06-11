@@ -1,0 +1,14 @@
+d:\tailieuSummer26\codemau\Mau_Git\git\bin\Debug\net10.0\git.exe
+d:\tailieuSummer26\codemau\Mau_Git\git\bin\Debug\net10.0\git.deps.json
+d:\tailieuSummer26\codemau\Mau_Git\git\bin\Debug\net10.0\git.runtimeconfig.json
+d:\tailieuSummer26\codemau\Mau_Git\git\bin\Debug\net10.0\git.dll
+d:\tailieuSummer26\codemau\Mau_Git\git\bin\Debug\net10.0\git.pdb
+d:\tailieuSummer26\codemau\Mau_Git\git\obj\Debug\net10.0\git.GeneratedMSBuildEditorConfig.editorconfig
+d:\tailieuSummer26\codemau\Mau_Git\git\obj\Debug\net10.0\git.AssemblyInfoInputs.cache
+d:\tailieuSummer26\codemau\Mau_Git\git\obj\Debug\net10.0\git.AssemblyInfo.cs
+d:\tailieuSummer26\codemau\Mau_Git\git\obj\Debug\net10.0\git.csproj.CoreCompileInputs.cache
+d:\tailieuSummer26\codemau\Mau_Git\git\obj\Debug\net10.0\git.dll
+d:\tailieuSummer26\codemau\Mau_Git\git\obj\Debug\net10.0\refint\git.dll
+d:\tailieuSummer26\codemau\Mau_Git\git\obj\Debug\net10.0\git.pdb
+d:\tailieuSummer26\codemau\Mau_Git\git\obj\Debug\net10.0\git.genruntimeconfig.cache
+d:\tailieuSummer26\codemau\Mau_Git\git\obj\Debug\net10.0\ref\git.dll
